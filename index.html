@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LET'S BE SHOOTER - FPS Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer"></div>
+    <div id="hud">
+        <div id="hp-display">
+            <span>HP: </span>
+            <div id="hp-bar">
+                <div id="hp-fill"></div>
+            </div>
+            <span id="hp-text">100/100</span>
+        </div>
+        <div id="ammo-display">
+            <span>탄약: <span id="ammo-count">30</span>/120</span>
+        </div>
+        <div id="crosshair"></div>
+    </div>
+
+    <div id="scoreboard" class="hidden">
+        <h2>킬뎃</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>팀</th>
+                    <th>플레이어</th>
+                    <th>킬</th>
+                    <th>뎃</th>
+                    <th>KD</th>
+                </tr>
+            </thead>
+            <tbody id="scoreboard-body">
+            </tbody>
+        </table>
+    </div>
+
+    <div id="game-info">
+        <span>WASD: 이동 | Space: 점프 | 마우스: 조준 | 클릭: 사격 | Tab: 스코어보드</span>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
